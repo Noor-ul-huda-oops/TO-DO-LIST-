@@ -1,4 +1,5 @@
 -- Project: To Do List--
+
 This is a terminal to-do list written in Java. You can add tasks, set a due date for a task, view all tasks, mark a task as complete, edit a task, and delete a task. The program has three classes: Task stores one task, TaskList manages the list, and ToDoList runs the menu. It uses core OOP ideas such as encapsulation, constructors, getters and setters, composition, and an ArrayList with generics. Input is checked, and invalid numbers are handled without crashing.
 
 Java Topics Used in the Project
