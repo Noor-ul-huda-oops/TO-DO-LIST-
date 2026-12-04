@@ -1,4 +1,6 @@
-// Done by Tehreem Fatima Bughio; 
+//this program done by  Noor ul huda brohi and Tehreem Fatima Bughio.
+
+//  this part is Done by Tehreem Fatima Bughio; 
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -62,7 +64,7 @@ public class ToDoList {
     private static TaskList todoList = new TaskList();
     private static Scanner sc = new Scanner(System.in);    
     
-// Done by Noor ul huda brohi ; 
+//  this part is Done by Noor ul huda brohi ; 
  public static void main(String[] args) {
         while (true) {
             displayMenu();
