@@ -1,4 +1,4 @@
-//this program done by  Noor ul huda brohi and Tehreem Fatima Bughio.
+//this program  is done by  Noor ul huda brohi and Tehreem Fatima Bughio.
 
 //  this part is Done by Tehreem Fatima Bughio; 
 import java.util.ArrayList;
